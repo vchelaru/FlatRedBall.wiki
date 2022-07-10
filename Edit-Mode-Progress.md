@@ -6,5 +6,19 @@ Edit mode is currently being incrementally built out. Over time, more features w
 * Adding new objects (such as circle or sprite) to an existing entity or screen
 * Modifying variables on objects (such as changing a sprite's X value)
 * Deleting instances from a screen or entity
+* Adding a new file
+* Changing references to new/existing files
+
+
+## Unknown
+
+* Adding lists of objects
+* Modifying the type of physics in a collision relationship
 
 ## Todo
+
+* Adding new variable
+* Adding new events
+* Adding collision relationships
+* Deleting entity
+* Switching an entity to top-down or platformer
