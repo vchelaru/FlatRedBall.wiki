@@ -8,6 +8,8 @@ Edit mode is currently being incrementally built out. Over time, more features w
 * Deleting instances from a screen or entity
 * Adding a new file
 * Changing references to new/existing files
+* Painting tiles on TileShapeCollections from Tiled
+* Deleting tiles on TileShapeCollection from Tiled
 
 
 ## Unknown
