@@ -24,3 +24,4 @@ Edit mode is currently being incrementally built out. Over time, more features w
 * Adding collision relationships
 * Deleting entity
 * Switching an entity to top-down or platformer
+* Adding new level screens
